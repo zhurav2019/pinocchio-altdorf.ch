@@ -90,7 +90,7 @@ export function Footer() {
                   className="flex items-center gap-2.5 text-sm text-background/70 hover:text-background transition-colors"
                 >
                   <Phone className="w-4 h-4 flex-shrink-0 text-background/40" aria-hidden="true" />
-                  +41 41 123 45 67
+                   +41418711616
                 </a>
               </li>
               <li>
