@@ -82,11 +82,11 @@ export function Footer() {
             <ul className="space-y-3">
               <li className="flex items-start gap-2.5 text-sm text-background/70">
                 <MapPin className="w-4 h-4 mt-0.5 flex-shrink-0 text-background/40" aria-hidden="true" />
-                <span>Musterstrasse 5<br />6460 Altdorf (UR)</span>
+                <span>Seilergasse 1 <br />6460 Altdorf (UR)</span>
               </li>
               <li>
                 <a
-                  href="tel:+41411234567"
+                  href="tel:+41418711616"
                   className="flex items-center gap-2.5 text-sm text-background/70 hover:text-background transition-colors"
                 >
                   <Phone className="w-4 h-4 flex-shrink-0 text-background/40" aria-hidden="true" />
