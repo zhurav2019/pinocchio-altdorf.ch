@@ -6,6 +6,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { ShoppingBag, Menu, X } from 'lucide-react'
 
 const navLinks = [
+  { href: '#top', label: 'Home' },
   { href: '#sortiment', label: 'Sortiment' },
   { href: '#ueber-uns', label: 'Über uns' },
   { href: '#kontakt', label: 'Kontakt' },
@@ -23,6 +24,10 @@ export function Navigation() {
 
   const scrollTo = (href: string) => {
     setMobileOpen(false)
+    if (href === '#top') {
+      window.scrollTo({ top: 0, behavior: 'smooth' })
+      return
+    }
     const id = href.replace('#', '')
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
   }
