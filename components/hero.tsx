@@ -14,8 +14,8 @@ export function Hero() {
       {/* Background image */}
       <div className="absolute inset-0 z-0">
         <Image
-          src="/images/hero.webp"
-          alt="Familie im Spielwarengeschäft Pinocchio in Altdorf"
+          src="/images/hero-storefront.webp"
+          alt="Aussenansicht der Kinderartikelbörse Pinocchio in Altdorf"
           fill
           priority
           className="object-cover"
