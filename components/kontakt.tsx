@@ -121,10 +121,10 @@ export function Kontakt() {
                   </p>
 
                   <a
-                    href="tel:+41418701616"
+                    href="tel:+41418711616"
                     className="text-sm text-primary hover:underline"
                   >
-                    041 870 16 16
+                    041 871 16 16
                   </a>
                 </div>
               </div>
@@ -258,7 +258,7 @@ export function Kontakt() {
               </a>
 
               <a
-                href="tel:+41418701616"
+                href="tel:+41418711616"
                 className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-secondary border border-border text-foreground font-semibold text-sm hover:bg-border transition-colors"
               >
                 <PhoneCall
