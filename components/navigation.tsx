@@ -7,9 +7,6 @@ import { ShoppingBag, Menu, X } from 'lucide-react'
 
 const navLinks = [
   { href: '#sortiment', label: 'Sortiment' },
-  { href: '#geschenkideen', label: 'Geschenkideen' },
-  { href: '#marken', label: 'Marken' },
-  { href: '#aktuelles', label: 'Aktuelles' },
   { href: '#ueber-uns', label: 'Über uns' },
   { href: '#kontakt', label: 'Kontakt' },
 ]
