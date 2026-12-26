@@ -8,12 +8,6 @@ const navLinks = [
   { href: '#kontakt', label: 'Kontakt' },
 ]
 
-const hours = [
-  { day: 'Mo – Fr', time: '09:00 – 12:00 / 13:30 – 18:30' },
-  { day: 'Samstag', time: '09:00 – 16:00' },
-  { day: 'Sonntag', time: 'Geschlossen' },
-]
-
 export function Footer() {
   const scrollTo = (href: string) => {
     const id = href.replace('#', '')
@@ -110,13 +104,19 @@ export function Footer() {
             <h3 className="font-semibold text-sm uppercase tracking-wider mb-5 text-background/50">
               Öffnungszeiten
             </h3>
-            <ul className="space-y-2.5">
-              {hours.map((h) => (
-                <li key={h.day} className="flex justify-between gap-4 text-sm">
-                  <span className="text-background/50">{h.day}</span>
-                  <span className="text-background/70 text-right">{h.time}</span>
-                </li>
-              ))}
+            <ul className="space-y-2.5 text-sm leading-relaxed text-background/70">
+              <li><span className="font-medium text-background">Dienstag:</span> 09:00–11:30 / 13:30–17:30 Uhr</li>
+              <li><span className="font-medium text-background">Freitag:</span> 13:30–17:30 Uhr</li>
+              <li>
+                <span className="font-medium text-background">Donnerstag:</span> 09:00–11:30 / 13:30–17:30 Uhr
+                <p className="mt-1 text-xs">Nur an folgenden Daten geöffnet:</p>
+                <div className="mt-2 space-y-1 border-l border-background/20 pl-3 text-xs">
+                  <p><span className="font-medium text-background">2026:</span> 17.09., 22.10., 19.11., 10.12.</p>
+                  <p><span className="font-medium text-background">2027:</span> 11.03., 08.04., 20.05., 23.09., 21.10., 11.11., 09.12.</p>
+                </div>
+              </li>
+              <li><span className="font-medium text-background">Dezember:</span> Zusätzlich Samstagvormittag von 09:00–11:30 Uhr geöffnet.</li>
+              <li><span className="font-medium text-background">Sonntag:</span> Geschlossen</li>
             </ul>
           </div>
         </div>
