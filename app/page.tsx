@@ -1,12 +1,7 @@
-
 import { Navigation } from '@/components/navigation'
 import { Hero } from '@/components/hero'
 import { WhyPinocchio } from '@/components/why-pinocchio'
 import { Sortiment } from '@/components/sortiment'
-
-// import { Geschenkideen } from '@/components/geschenkideen'
-// import { Marken } from '@/components/marken'
-// import { Aktuelles } from '@/components/aktuelles'
 
 import { UeberUns } from '@/components/ueber-uns'
 import { Kontakt } from '@/components/kontakt'
@@ -22,15 +17,6 @@ export default function HomePage() {
         <Hero />
         <WhyPinocchio />
         <Sortiment />
-
-        {/* Скрыто: Nach Alter и Für jeden Anlass */}
-        {/* <Geschenkideen /> */}
-
-        {/* Скрыто: Qualität, der wir vertrauen */}
-        {/* <Marken /> */}
-
-        {/* Скрыто: News & Aktionen и новости */}
-        {/* <Aktuelles /> */}
 
         <UeberUns />
         <FAQ />

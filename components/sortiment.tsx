@@ -9,37 +9,37 @@ const categories = [
   {
     name: 'Kinderschuhe',
     description: 'Bequeme und hochwertige Schuhe in allen Grössen (18 – 45).',
-    image: '/images/Kinderschuhe.png',
+    image: '/images/Kinderschuhe.webp',
     tag: 'Kinderschuhe',
   },
   {
     name: 'Kinderkleidung',
     description: 'Alltags-, Outdoor-, Fest-  und Freizeitkleider in allen Grössen (50 – 176).',
-    image: '/images/Kinderkleidung.png',
+    image: '/images/Kinderkleidung.webp',
     tag: 'Kinderkleidung',
   },
   {
     name: 'Babyausstattung',
     description: 'Alles für die Kleinsten,  Kinderbetten, Kinderwagen, Autositze, Wickeltische, Badewannen, Schoppenflaschen, Babykleider und vieles mehr.',
-    image: '/images/Kinderwagen.png',
+    image: '/images/Kinderwagen.webp',
     tag: 'Kinderwagen',
   },
   {
     name: 'Sportartikel',
     description: 'Fussballschuhe, Turnschuhe, Sport- und Skiausrüstung für aktive Kinder <br /> Plüschtiere (streichen).',
-    image: '/images/Sportartikel.png',
+    image: '/images/Sportartikel.webp',
     tag: 'Sportartikel',
   },
   {
     name: 'Spielzeug',
     description: 'Gesellschafts- und  Geschicklichkeitsspiele, Puzzles, Playmobile, Lego und vieles mehr für neugierige Kinder, die gerne Neues ausprobieren.',
-    image: '/images/Plüschtiere.png',
+    image: '/images/Plüschtiere.webp',
     tag: 'Plüschtiere',
   },
  {
     name: 'Schwimmartikel',
     description: 'Badekleider und Schwimmhilfen haben wir das ganze Jahr im Sortiment.',
-    image: '/images/Schwimmartikel.png',
+    image: '/images/Schwimmartikel.webp',
     tag: 'Schwimmartikel',
   },
 

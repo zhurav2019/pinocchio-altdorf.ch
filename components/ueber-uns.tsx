@@ -26,12 +26,12 @@ const testimonials = [
 ]
 
 const galleryImages = [
-  { src: '/images/1.png', alt: 'Geschäft Pinocchio von aussen', wide: true },
-  { src: '/images/2.png', alt: 'Holzspielzeug im Regal' },
-  { src: '/images/3.png', alt: 'Persönliche Beratung im Geschäft' },
-  { src: '/images/4.png', alt: 'Kuscheltiere im Display' },
-  { src: '/images/5.png', alt: 'Gesellschaftsspiele' },
-  { src: '/images/6.png', alt: 'Gesellschaftsspiele' },
+  { src: '/images/1.webp', alt: 'Geschäft Pinocchio von aussen', wide: true },
+  { src: '/images/2.webp', alt: 'Holzspielzeug im Regal' },
+  { src: '/images/3.webp', alt: 'Persönliche Beratung im Geschäft' },
+  { src: '/images/4.webp', alt: 'Kuscheltiere im Display' },
+  { src: '/images/5.webp', alt: 'Gesellschaftsspiele' },
+  { src: '/images/6.webp', alt: 'Gesellschaftsspiele' },
 ]
 
 export function UeberUns() {
@@ -50,7 +50,7 @@ export function UeberUns() {
           >
             <div className="relative h-80 lg:h-[480px] rounded-3xl overflow-hidden shadow-lg">
               <Image
-                src="/images/about.png"
+                src="/images/about.webp"
                 alt="Team im Spielwarengeschäft Pinocchio, persönliche Beratung"
                 fill
                 className="object-cover"
